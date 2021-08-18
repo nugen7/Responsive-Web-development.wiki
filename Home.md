@@ -1,4 +1,4 @@
-# # What Effect Does Responsive Web Design Have on WordPress Themes?
+# What Effect Does Responsive Web Design Have on WordPress Themes?
 
 How WordPress Themes are Affected by Responsive Web Design
 Responsive Web Design is a groundbreaking technique that automatically adapts the html layout of a webpage to the width and height of any screen device. Furthermore, the layout can be adjusted to flow smoothly on any device with the use of CSS tailored to that device. From a technical standpoint, the html that is created is the same across all devices.The CSS plays a critical part in the management of each device. Here's an illustration of how it works: On a laptop or desktop, a homepage slider with a width of 960 pixels is automatically scaled to 300 pixels for iPhones and comparable devices!
